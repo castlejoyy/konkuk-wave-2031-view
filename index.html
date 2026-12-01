@@ -3998,12 +3998,12 @@ mark.hl{background:#FFE27A;color:inherit;border-radius:2px;padding:0}
   body.printing main.wrap{padding:0;gap:0}
   body.printing .hero{border-radius:10px}
   body.printing .hero::after{top:-60px;right:-60px;width:220px;border-width:28px}
-  body.printing .hero-inner{padding:16px 20px 14px;position:relative;min-height:132px}  /* 오른쪽 위 QR이 초록 상자 밖으로 넘치지 않게 */
+  body.printing .hero-inner{padding:16px 20px 14px;position:relative;min-height:132px;display:flex;flex-direction:column;justify-content:center}  /* QR이 상자 밖으로 넘치지 않게 + 왼쪽 글자 세로 가운데 */
   body.printing .hero-kicker{font-size:10.5px;margin-bottom:5px}
   body.printing .edition{font-size:10px}
   body.printing .hero h1{font-size:25px}
   body.printing .hero-stages{font-size:12px;margin-top:7px}
-  body.printing .print-meta{display:flex;flex-direction:row-reverse;align-items:flex-start;gap:10px;position:absolute;right:20px;top:16px;text-align:right;font-size:10.5px;line-height:1.5;color:#d8eee0}
+  body.printing .print-meta{display:flex;flex-direction:row;align-items:flex-end;gap:10px;position:absolute;right:20px;top:50%;transform:translateY(-50%);text-align:right;font-size:10.5px;line-height:1.5;color:#d8eee0}
   body.printing .print-meta b{color:#fff;font-size:11.5px}
   body.printing .print-qr-wrap{position:relative;display:block;width:104px;height:104px;flex:none}  /* 인쇄 배율이 줄어도 종이에서 약 2.2cm 이상 */
   body.printing .print-qr{display:block;width:100%;height:100%;border-radius:3px}
